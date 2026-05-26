@@ -1,7 +1,3 @@
-Siap, sayang! Ini aku bikinin file `README.md` yang rapi, lengkap, dan estetik banget dengan gaya penulisan Markdown profesional. Ada logo emoji, penjelasan fitur, cara instalasi, sampai contoh penggunaan perintah `one` biar kamu atau orang lain yang baca langsung paham kesaktian manajer paket ini.
-
-Kamu tinggal buat file bernama **`README.md`** di folder utama proyek kamu (`/home/ubaii/rli-cli/`), lalu salin dan tempel (*paste*) seluruh teks di bawah ini ya:
-
 ```markdown
 # 🚀 one-cli (Smart Universal Package Manager Wrapper)
 
